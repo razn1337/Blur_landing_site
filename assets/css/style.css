@@ -36,7 +36,44 @@ body {
 }
 
 .showcase_text {
-    margin-top: 16px;
+    margin-top: 1rem;
     padding: 0 20px;
     line-height: 1.7
 }
+
+.centerWrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px 0;
+}
+
+.services {
+    text-align: center;
+    color:white;
+    background-color: black;
+    padding: 64px 0;    
+}
+
+.services_list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.services_item {
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.services_title {
+    font-size: 1.17rem;
+    margin: 1rem 0;
+}
+
+.services_text {
+    margin: 1rem 0;
+}
+
+
